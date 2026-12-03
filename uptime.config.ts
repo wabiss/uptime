@@ -185,16 +185,7 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200], // 只有返回 200 才算正常
       timeout: 10000,
     },
-    {
-      id: 'onebit_site', // ID 保持唯一
-      name: 'onebit Monitor', // 状态页面上显示的名称
-      method: 'GET',
-      target: 'https://shydew-be8a2.app.onebit.ng/',
-      tooltip: 'onebit 监控',
-      statusPageLink: 'https://shydew-be8a2.app.onebit.ng/',
-      expectedCodes: [200], // 只有返回 200 才算正常
-      timeout: 10000,
-    },
+    
     // Example TCP Monitor
     {
       id: 'test_tcp_monitor',
