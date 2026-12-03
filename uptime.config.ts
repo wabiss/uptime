@@ -175,6 +175,16 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200], // 只有返回 200 才算正常
       timeout: 10000,
     },
+    {
+      id: 'zenavo_site', // ID 保持唯一
+      name: 'zenavo Monitor', // 状态页面上显示的名称
+      method: 'GET',
+      target: 'https://dlxx.zenavo.dev/',
+      tooltip: 'zenavo 监控',
+      statusPageLink: 'https://dlxx.zenavo.dev/',
+      expectedCodes: [200], // 只有返回 200 才算正常
+      timeout: 10000,
+    },
     // Example TCP Monitor
     {
       id: 'test_tcp_monitor',
