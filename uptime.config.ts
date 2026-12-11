@@ -175,6 +175,16 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200], // 只有返回 200 才算正常
       timeout: 10000,
     },
+    {
+      id: 'reverhost_site', // ID 保持唯一
+      name: 'reverhost Monitor', // 状态页面上显示的名称
+      method: 'GET',
+      target: 'https://dlxx-f6b2d3c5.easyhost.fun/',
+      tooltip: 'reverhost 监控',
+      statusPageLink: 'https://dlxx-f6b2d3c5.easyhost.fun/',
+      expectedCodes: [200], // 只有返回 200 才算正常
+      timeout: 10000,
+    },
     
     // Example TCP Monitor
     {
